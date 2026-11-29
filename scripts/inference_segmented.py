@@ -159,6 +159,7 @@ def main():
     parser.add_argument(
         "--video_path", 
         type=str, 
+    print(f"Results will be saved to: {args.output_file}")
     
     # Open file in 'w' mode to overwrite existing file
     with open(args.output_file, "w", encoding="utf-8") as f_out:
