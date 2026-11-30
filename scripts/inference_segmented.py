@@ -159,6 +159,7 @@ def main():
     parser.add_argument(
         "--video_path", 
         type=str, 
+
     # 5. Open Output File and Process
     print(f"Results will be saved to: {args.output_file}")
     
