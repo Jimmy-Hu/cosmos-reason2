@@ -159,6 +159,7 @@ def main():
     parser.add_argument(
         "--video_path", 
         type=str, 
+        print("Could not detect video duration, will continue reading segments until the end of the video...")
         total_duration = float('inf')
 
     # 5. Open Output File and Process
