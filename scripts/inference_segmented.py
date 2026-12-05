@@ -159,6 +159,7 @@ def main():
     parser.add_argument(
         "--video_path", 
         type=str, 
+    print(f"Total video duration: {total_duration:.2f} seconds")
     
     if total_duration == 0:
         print("Could not detect video duration, will continue reading segments until the end of the video...")
