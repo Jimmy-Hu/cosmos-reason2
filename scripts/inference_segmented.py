@@ -159,6 +159,7 @@ def main():
     parser.add_argument(
         "--video_path", 
         type=str, 
+        print("Please ensure you provided the correct model ID or path.")
         sys.exit(1)
 
     # 4. Calculate Segmentation
