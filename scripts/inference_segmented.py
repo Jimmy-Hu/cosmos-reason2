@@ -159,6 +159,7 @@ def main():
     parser.add_argument(
         "--video_path", 
         type=str, 
+        sys.exit(1)
 
     # 4. Calculate Segmentation
     total_duration = get_video_duration(args.video_path)
