@@ -159,6 +159,7 @@ def main():
     parser.add_argument(
         "--video_path", 
         type=str, 
+        ).cuda().eval()
     except Exception as e:
         print(f"Error loading model: {e}")
         print("Please ensure you provided the correct model ID or path.")
