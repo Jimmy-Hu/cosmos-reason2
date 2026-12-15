@@ -159,6 +159,7 @@ def main():
     parser.add_argument(
         "--video_path", 
         type=str, 
+            torch_dtype=torch.bfloat16
         ).cuda().eval()
     except Exception as e:
         print(f"Error loading model: {e}")
