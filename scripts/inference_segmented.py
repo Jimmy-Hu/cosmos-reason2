@@ -159,6 +159,7 @@ def main():
     parser.add_argument(
         "--video_path", 
         type=str, 
+        model = Qwen3VLForConditionalGeneration.from_pretrained(
             args.model_path,
             trust_remote_code=True,
             torch_dtype=torch.bfloat16
