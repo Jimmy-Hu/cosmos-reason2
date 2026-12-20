@@ -159,6 +159,7 @@ def main():
     parser.add_argument(
         "--video_path", 
         type=str, 
+    print(f"Loading model from {args.model_path}...")
     try:
         processor = Qwen3VLProcessor.from_pretrained(args.model_path, trust_remote_code=True)
         model = Qwen3VLForConditionalGeneration.from_pretrained(
