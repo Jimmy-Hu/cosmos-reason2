@@ -159,6 +159,7 @@ def main():
     parser.add_argument(
         "--video_path", 
         type=str, 
+        sys.exit(1)
 
     # 3. Initialize Model
     print(f"Loading model from {args.model_path}...")
