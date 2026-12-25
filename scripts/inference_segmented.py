@@ -159,6 +159,7 @@ def main():
     parser.add_argument(
         "--video_path", 
         type=str, 
+        print(f"Error: Video file not found at {args.video_path}")
         sys.exit(1)
 
     # 3. Initialize Model
