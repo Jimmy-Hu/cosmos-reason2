@@ -159,6 +159,7 @@ def main():
     parser.add_argument(
         "--video_path", 
         type=str, 
+    # 2. Check Video Path
     if not os.path.exists(args.video_path):
         print(f"Error: Video file not found at {args.video_path}")
         sys.exit(1)
