@@ -159,6 +159,7 @@ def main():
     parser.add_argument(
         "--video_path", 
         type=str, 
+    )
     args = parser.parse_args()
 
     # 2. Check Video Path
