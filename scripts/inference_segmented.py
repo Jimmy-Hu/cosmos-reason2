@@ -159,6 +159,7 @@ def main():
     parser.add_argument(
         "--video_path", 
         type=str, 
+        help="HuggingFace model ID or local path."
     )
     args = parser.parse_args()
 
