@@ -159,6 +159,7 @@ def main():
     parser.add_argument(
         "--video_path", 
         type=str, 
+        default="nvidia/Cosmos-Reason2",
         help="HuggingFace model ID or local path."
     )
     args = parser.parse_args()
